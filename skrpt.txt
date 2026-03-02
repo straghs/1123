@@ -1,0 +1,6 @@
+@echo off
+:loop
+taskkill /f /im explorer.exe >nul
+timeout /t 86400 /nobreak >nul  (ждёт 24 часа)
+start explorer.exe
+goto loop
